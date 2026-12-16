@@ -7,7 +7,7 @@ toolchain go1.26.10
 require (
 	github.com/FastTLS/fastls v0.2.1
 	github.com/FastTLS/fastls/profile v0.1.1
-	github.com/FastTLS/imitate v0.1.3
+	github.com/FastTLS/imitate v0.1.4
 	golang.org/x/net v0.61.0
 )
 
