@@ -1,6 +1,8 @@
 # fastls-curl
 
-v0.2.2 固定 imitate v0.1.3，包含 Windows Chrome／Edge 158 与 Firefox 160 的有界实测配置。显式使用 `--profile edge/158/windows` 等规范 ID；已安装旧版须升级，不会自动下载指纹。
+v0.2.4（2026-12-17）：固定 imitate v0.1.4（`browser-269fba07cce9aef8`），包含 Windows Chrome 159、Edge 159 与 Firefox 162 的有界实测配置。显式使用 `--profile chrome/159/windows`、`--profile edge/159/windows` 或 `--profile firefox/162/windows`；旧安装需显式升级，不会自动下载配置。正式产物、摘要与来源见 [v0.2.4](https://github.com/FastTLS/fastls-curl/releases/tag/v0.2.4)，实测范围见 [imitate](https://github.com/FastTLS/imitate/releases/tag/v0.1.4)。
+
+历史 v0.2.2 固定 imitate v0.1.3，包含 Windows Chrome／Edge 158 与 Firefox 160 的有界实测配置。显式使用 `--profile edge/158/windows` 等规范 ID；已安装旧版须升级，不会自动下载指纹。
 
 基于 [FastTLS/fastls](https://github.com/FastTLS/fastls) 的 HTTP 命令行工具，命令名 **`fcurl`**。支持常用 curl 参数、TLS/HTTP 指纹、代理与流式下载。本批版本为 `v0.2.4`；可下载的正式产物以 [GitHub Releases](https://github.com/FastTLS/fastls-curl/releases) 为准。
 
