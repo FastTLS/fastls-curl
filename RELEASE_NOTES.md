@@ -1,3 +1,5 @@
+fcurl v0.2.4 pins imitate v0.1.4 and the verified Chrome 159, Firefox 162 and Edge 159 browser catalog. Existing transport defaults, request limits and Cookie behavior are unchanged. The frozen browser-upgrade candidate passed five-platform regressions and installed archive checks, Linux race and the five-minute resource check in run 49936334649. Final v0.2.4 archives receive five-platform identity and installation checks, and are promoted without rebuilding. Published tags and prior assets are retained.
+
 fcurl v0.2.3 reports the linked imitate version dynamically. The v0.2.2 executable already linked imitate v0.1.3 and used the updated data, but its --version description still contained a hard-coded 0.1.2 string. Published v0.2.2 assets and tags are retained.
 
 fcurl v0.2.2 pins imitate v0.1.3 with verified Windows Chrome 158, Edge 158 and Firefox 160 profiles. Use explicit --profile canonical IDs; existing defaults are preserved. Five-platform runtime/install checks, Linux race and five-minute resource checks passed in run 44999612010. This data update does not change transport or Cookie mechanisms.
